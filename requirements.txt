@@ -1,0 +1,7 @@
+PyQt6
+websocket-client
+requests
+pandas
+numpy
+asyncio
+websockets
